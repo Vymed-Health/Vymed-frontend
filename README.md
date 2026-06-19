@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./frontend/public/logo/vymed_logo.png" alt="Vymed Logo" width="120" height="120" />
+  <img src="public/logo/vymed_logo.png" alt="Vymed Logo" width="120" height="120" />
   <h1 align="center">Vymed</h1>
   <p align="center">
     <strong>Pharmaceutical Provenance on the Stellar Blockchain</strong>
