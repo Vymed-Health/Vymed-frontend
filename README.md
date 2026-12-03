@@ -280,7 +280,7 @@ graph LR
 #### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-org/vymed.git
+git clone https://github.com/Vymed-Health/Vymed-frontend.git
 cd vymed
 ```
 
@@ -705,8 +705,8 @@ We welcome contributions from the community! Whether you're a blockchain develop
 
 ## 💬 Community
 
-- **Discussions**: [GitHub Discussions](https://github.com/your-org/vymed/discussions)
-- **Issues**: [GitHub Issues](https://github.com/your-org/vymed/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/Vymed-Health/Vymed-frontend/discussions)
+- **Issues**: [GitHub Issues](https://github.com/Vymed-Health/Vymed-frontend/issues)
 - **Twitter/X**: [@vymed](https://twitter.com/vymed)
 - **Discord**: [Join our Discord](https://discord.gg/vymed)
 
