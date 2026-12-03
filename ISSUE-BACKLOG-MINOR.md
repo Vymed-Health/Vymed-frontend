@@ -21,7 +21,7 @@ Ensure screen readers announce camera control buttons clearly on the barcode sca
 
 ---
 
-## #2: Add web manifest, favicon, and mobile meta tags in app/layout.tsx
+## #2: Add web manifest, favicon, and mobile meta tags in index.html
 
 - **Labels**: `complexity:trivial, frontend, seo`
 
@@ -29,10 +29,10 @@ Ensure screen readers announce camera control buttons clearly on the barcode sca
 
 
 ### Summary
-Complete Next.js App Router metadata configuration for Vymed supply chain verifier.
+Complete HTML metadata configuration in `index.html` for Vymed supply chain verifier.
 
 ### Requirements
-- Set title template: `%s | Vymed - Pharmaceutical Verification`.
+- Set `<title>Vymed - Pharmaceutical Verification</title>` and OpenGraph/mobile meta tags.
 - Add SVG shield favicon and PWA manifest configuration.
 - Verify metadata rendering using browser inspector.
 
